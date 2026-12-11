@@ -4,13 +4,13 @@
     {
       "key": "jzp",
       "status": "absent",
-      "checked_at": "2026-12-10T16:01:11+01:00",
+      "checked_at": "2026-12-11T12:01:13+01:00",
       "url": "https://www.automatmatuska.cz/aktualne-na-cepu-jzp/"
     },
     {
       "key": "dejvice",
       "status": "present",
-      "checked_at": "2026-12-10T16:01:11+01:00",
+      "checked_at": "2026-12-11T12:01:13+01:00",
       "url": "https://www.automatmatuska.cz/aktualne-na-cepu-dejvice/"
     }
   ]
